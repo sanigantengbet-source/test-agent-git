@@ -1,0 +1,6 @@
+{
+  "name": "githubupps",
+  "description": "AI-powered GitHub Uploader and management workspace with local Antigravity CLI agent integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
